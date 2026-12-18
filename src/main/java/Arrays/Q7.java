@@ -26,6 +26,11 @@ public class Q7 {
 
     static void printOccurence(int[] arr) {
 
+        // In your code, visit = true indicates that the current element has not been
+        // found at an earlier index, so it is eligible to be printed.
+
+        //Print the frequency only when the current element is at its last occurrence in the array.
+
         int n = arr.length;
 
         for (int i = 0; i < n; i++) {
