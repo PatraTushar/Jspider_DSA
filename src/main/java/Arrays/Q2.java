@@ -11,11 +11,10 @@ public class Q2 {
         arr[b] = temp;
     }
 
-    static void reverse(int[] arr) {
+    static void reverse(int[] arr,int i,int j) {
 
         int n = arr.length;
-        int i = 0;
-        int j = n - 1;
+
 
         while (i < j) {
 
@@ -31,7 +30,7 @@ public class Q2 {
         int n = arr.length;
         int half = n / 2;
 
-        swap(arr, half, n - 1);
+        reverse(arr, half, n - 1);
 
         for (int i = n / 2; i < n; i++) {
 
@@ -44,7 +43,7 @@ public class Q2 {
     public static void main(String[] args) {
 
         int[] arr = {1, 2, 3, 4, 5};
-        reverse(arr);
+        reverse(arr,0,arr.length-1);
         System.out.println(Arrays.toString(arr));
 
         int[] arr1={10,20,30,40,50};
