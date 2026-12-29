@@ -99,7 +99,7 @@ public class CustomArrayList<T> {
     public static void main(String[] args) {
 
         // Integer List
-        CustomArrayList<Integer> intList = new CustomArrayList<>();
+        CustomArrayListUsingGenerics<Integer> intList = new CustomArrayListUsingGenerics<>();
         intList.add(10);
         intList.add(20);
         intList.add(30);
@@ -125,7 +125,7 @@ public class CustomArrayList<T> {
         intList.print();  // Output: (empty list)
 
         // String List
-        CustomArrayList<String> stringList = new CustomArrayList<>();
+        CustomArrayListUsingGenerics<String> stringList = new CustomArrayListUsingGenerics<>();
         stringList.add("Apple");
         stringList.add("Banana");
         stringList.add("Cherry");
